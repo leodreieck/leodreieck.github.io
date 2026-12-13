@@ -53,6 +53,6 @@ FAKTEN (zum Nachschlagen, vor Veröffentlichung löschen)
 
 - [DiscSpotter](/discspotter)
 - [Sektpong](/sektpong)
-- [Maschinenhändler Simulator](/maschinenhaendler-simulator)
+- [Maschinenhändler Simulator](/machinerytradesimulator)
 - [Chrissis Tipprunde](/tipprunde)
 - [ultimate-essen.de](/ultimate-essen)
