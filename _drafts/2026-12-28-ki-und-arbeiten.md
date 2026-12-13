@@ -16,7 +16,7 @@ FAKTEN (zum Nachschlagen, vor Veröffentlichung löschen)
     Maschinenhändler   18 von 18
     ultimate-essen.de  22 von 25
 - Fünf Projekte gestartet zwischen April und Dezember 2026, alle neben dem Job
-- Maschinenhändler Simulator: Idee, Game Design und Prototyp zuerst in einem claude.ai-Chat, dann in zwei Tagen spielbar
+- Maschinenhandel-Simulator: Idee, Game Design und Prototyp zuerst in einem claude.ai-Chat, dann in zwei Tagen spielbar
 - DiscSpotter nutzt KI auch im Produkt selbst (Gemini liest Mails) – KI als Werkzeug UND als Bauteil
 - Früherer Artikel als Vergleich: /eigene-website (2022, "learning by doing" mit Jekyll)
 -->
@@ -53,6 +53,6 @@ FAKTEN (zum Nachschlagen, vor Veröffentlichung löschen)
 
 - [DiscSpotter](/discspotter)
 - [Sektpong](/sektpong)
-- [Maschinenhändler Simulator](/machinerytradesimulator)
+- [Maschinenhandel-Simulator](/machinerytradesimulator)
 - [Chrissis Tipprunde](/tipprunde)
 - [ultimate-essen.de](/ultimate-essen)
