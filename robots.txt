@@ -13,6 +13,13 @@ User-agent: ChatGPT-User
 User-agent: Google-Extended
 User-agent: ClaudeBot
 User-agent: Claude-User
+User-agent: facebookexternalhit
+User-agent: meta-externalfetcher
+User-agent: LinkedInBot
+User-agent: Twitterbot
+User-agent: WhatsApp
+User-agent: Mastodon
+User-agent: Cardyb
 Allow: /
 Disallow: /ueber
 Disallow: /impressum
