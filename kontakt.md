@@ -1,4 +1,6 @@
 ---
+description: "Du möchtest mich kontaktieren? Here you go!"
+sitemap: false
 layout: default
 title: Kontakt
 permalink: /kontakt

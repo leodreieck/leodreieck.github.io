@@ -24,7 +24,7 @@ layout: home
 <div class="blocker-top"> </div>
 
 
-<p style="text-align: center; font-size: 40px"> <b> Hey there, willkommen!</b></p>
+<h1 style="text-align: center; font-size: 40px; font-weight: bold"> Hey there, willkommen!</h1>
 <p style="text-align: center; font-size: 24px"> Schön, dass du da bist!</p>
 <p style="text-align: center; font-size: 24px"> Schau dich gerne in aller Ruhe um! </p>
 <p style="text-align: center; font-size: 24px"> <a href="/feed">Hier</a> geht es zu allen Posts.</p>

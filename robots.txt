@@ -21,6 +21,7 @@ User-agent: WhatsApp
 User-agent: Mastodon
 User-agent: Cardyb
 Allow: /
-Disallow: /ueber
 Disallow: /impressum
 Disallow: /kontakt
+
+Sitemap: https://www.leodreieck.de/sitemap.xml

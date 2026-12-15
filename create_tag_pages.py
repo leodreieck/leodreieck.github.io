@@ -53,7 +53,7 @@ print(new_tag_pages)
 for tag in new_tag_pages:
     tag_filename = TAG_DIR + tag.replace(' ', '_') + '.md'
     f = open(tag_filename, 'a')
-    write_str = '---\nlayout: tagpage\ntitle: \"Tag: ' + tag + '\"\ntag: ' + tag + '\n---\n'
+    write_str = '---\ndescription: \"Alle Beiträge auf leodreieck.de zum Thema ' + tag.capitalize() + '.\"\nlayout: tagpage\ntitle: \"Tag: ' + tag + '\"\ntag: ' + tag + '\n---\n'
     f.write(write_str)
     f.close()
 print("Tagpages generated for {}, count: {}".format(new_tag_pages, new_tag_pages.__len__()))

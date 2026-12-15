@@ -1,4 +1,5 @@
 ---
+description: "Wie hat ein Halb-Techie vor KI seine Website gebaut? Das und mehr erfährst du hier."
 layout: tagpage
 title: "HowTos"
 tag: howto

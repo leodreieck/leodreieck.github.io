@@ -1,4 +1,5 @@
 ---
+description: "Oft und nicht so oft gefragte Fragen."
 layout: default
 title: FAQ
 permalink: /faq
@@ -16,7 +17,7 @@ Antwort
 <details>
 <summary><b> Wie hast du diese Webseite erstellt? Worüber läuft sie? </b></summary>
 <p style="text-align: justify">
-Die Langfassung gibt es <a href="/2022/11/16/eigene-website.html" target="_blank">hier</a>, aber in der Kurzfassung: 
+Die Langfassung gibt es <a href="/eigene-website" target="_blank">hier</a>, aber in der Kurzfassung: 
 <ul>
 <li> Die Erstellung der Seite selbst wird vereinfacht durch den Static-Website-Generator <a href="https://jekyllrb.com/" target="_blank">Jekyll</a></li>
 <li> Gehostet wird sie über <a href="https://pages.github.com/" target="_blank">GitHub Pages</a></li>
